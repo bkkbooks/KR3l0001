@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3l0001/WYG/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 西京雜記
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-11 04:00:36.317616'
+  source:
+    repository: kanripo
+    path: KR3l0001/KR3l0001_000.txt
+hash: sha256:a6f3ed2d12c78410e106514f62f55b8fc8be14ea4b1f4bfc57d3960346022931
