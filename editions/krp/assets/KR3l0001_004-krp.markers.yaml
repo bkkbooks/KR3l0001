@@ -329,6 +329,7 @@ markers:
   - {type: line-break, offset: 1028, content: '', id: KR3l0001_SBCK_004-3b03}
   - {type: punctuation, offset: 1035, content: (, id: KR3l0001_krp_004-bkkpn1}
   - {type: variant, offset: 1035, length: 4, content: 酒名金漿, WYG: ''}
+  - {type: voice, offset: 1035, length: 9, name: note, id: n1}
   - {type: punctuation, offset: 1039, content: /, id: KR3l0001_krp_004-bkkpn2}
   - {type: punctuation, offset: 1044, content: ), id: KR3l0001_krp_004-bkkpn3}
   - {type: variant, offset: 1044, length: 0, content: '', WYG: 酒名金漿}
@@ -785,4 +786,4 @@ markers:
   - {type: variant, offset: 2545, length: 0, content: '', WYG: 西京雜記卷四欽定四庫全書西京雜記卷五漢劉歆撰晉葛洪輯}
   - {type: page-break, offset: 2545, content: '', id: KR3l0001_WYG_005-1a, image: WYG1035/WYG1035-0020a.png}
   back: []
-hash: sha256:5557831e3d326ce8034e1d9e8001d54dc3f6a42637ac67ac3d37ff22dd8fb06b
+hash: sha256:aa18f71498317f340a50b85da33e28690a40ed824db73222d7c744bb43a3267d
