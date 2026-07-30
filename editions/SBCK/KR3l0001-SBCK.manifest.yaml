@@ -22,7 +22,7 @@ assets:
   - {seq: 2, filename: KR3l0001_002-SBCK.yaml, hash: 'sha256:d768447eff0cf998ee33801fb8908d487dbe8a8514a296b4e715c7d572b1c601'}
   - {seq: 3, filename: KR3l0001_003-SBCK.yaml, hash: 'sha256:8852ca8e934ab60370a8d081242a51aa172b3d7a7c64bce325a1e4dfea375c0e'}
   - {seq: 4, filename: KR3l0001_004-SBCK.yaml, hash: 'sha256:ba3e10c82b690b0be943c3b5c42c69dbd8b38ebd99c0b0e4c6fa120c0749c12e'}
-  - {seq: 5, filename: KR3l0001_005-SBCK.yaml, hash: 'sha256:9014f7de71c4e3a6602826a67092713b5916000632fc769d5779c031b006e266'}
+  - {seq: 5, filename: KR3l0001_005-SBCK.yaml, hash: 'sha256:7c8cd7b75ae3ed13da1d9aec6648de36b8f51001e5baa331262d13fc00b3e931'}
   - {seq: 6, filename: KR3l0001_006-SBCK.yaml, hash: 'sha256:9b33e72a6425406c84208e30806c10879c1d53fbe13afe9804c3d127828d2ccc'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3l0001_000-SBCK.markers.yaml, hash: 'sha256:d004ac355b67066bcc1185db9ce4f18b31f63685ea8458bc3827abda8b5ca55b'}
@@ -30,7 +30,7 @@ assets:
   - {seq: 2, role: markers, filename: assets/KR3l0001_002-SBCK.markers.yaml, hash: 'sha256:39a0d3963bbd4f829d6fd8cedb908e8f56bec5271104d6aef025f7ae254015a7'}
   - {seq: 3, role: markers, filename: assets/KR3l0001_003-SBCK.markers.yaml, hash: 'sha256:3042cb0732bd153526cb145df3676072b1e36b91261a5c78a695be9d30685e13'}
   - {seq: 4, role: markers, filename: assets/KR3l0001_004-SBCK.markers.yaml, hash: 'sha256:60ae355f5a157ee915d978170e22bc3710996cc63a1bb8d6f71b320e890e2b7d'}
-  - {seq: 5, role: markers, filename: assets/KR3l0001_005-SBCK.markers.yaml, hash: 'sha256:2a541d721b3fd16aabcc0789d79d9ab3717679e134fe9d40a9b69b7284c35323'}
+  - {seq: 5, role: markers, filename: assets/KR3l0001_005-SBCK.markers.yaml, hash: 'sha256:154df64fdca75047ae5ff020eac60074cd913cbf7bcdfc1eff2670cb74c44bba'}
   - {seq: 6, role: markers, filename: assets/KR3l0001_006-SBCK.markers.yaml, hash: 'sha256:c36da38fab155d76585a357e3fc34e6a2e9156ce7858a5a309ffe13f81964359'}
 table_of_contents:
 - ref:
@@ -88,8 +88,8 @@ table_of_contents:
     marker_id: KR3l0001_SBCK_005-1a
     span:
     - body
-    - 0
-    - 1794
+    - 604
+    - 2398
   label: juan 005
   type: section
   level: 1
@@ -103,4 +103,4 @@ table_of_contents:
   label: juan 006
   type: section
   level: 1
-hash: sha256:66af63a97858485dde5413d6f8d4861256048fe280720c5bbbce2ec7e7432a96
+hash: sha256:7163335068156b48dd9e0770ec73a340231877d3664239b258d58b76900c0064
